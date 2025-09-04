@@ -1,0 +1,110 @@
+﻿# firmeware check service
+
+Our software is tested extensively by QA with each controller. 
+These tests are based on the hardware and of course the controller software, here called firmware.
+Each tightening controller with a firmware has a version number. 
+The test must be repeated with each new firmware "software version" and after a successful test, a release can take place.
+
+The nextGen app can now show the worker whether the firmware currently in use has been tested and whether it has been released.
+This is only done with OpenProtocol wrenches. To do this, the nextGen app must read the required information from the tool.
+The functionality is not an own service, it is implemented in the existing service:\amp-services\src\OverallStatusService\
+There is a REST API interface where the information about the controller and firmware check can be retrieved. 
+The URL for this is set in the configuration.<br>
+HttpGet<br>
+/{controllerId}  return the information about the controller with this Id<br>
+empty            return the information in a list, about all controller<br>
+
+
+## The following MID can be used for this purpose
+
+MID 0001 Application Communication start and the answer contains the required information depending on the version.
+MID 0002 Application Communication start acknowledge
+Controller name 
+Controller software version   byte 84-85 06 value = 86-104. 19 ASCII characters. In Revsion 2
+Controller serial number
+Tool software version 
+System type
+
+ID 0041 Tool data upload reply
+Tool serial number
+Tool type
+Controller software version
+Tool model 
+
+The firmwareCheck service processes this data and displays it accordingly if the dialog is open.
+**If the firmware is not supported, the tool will not be released.**
+
+In the configuration for the service, you must define where the information for the firmware check is stored. 
+This information is stored on the system as normal ASCII files.
+
+In the **firmwarecheckTools.txt** file, the different types are defined,
+where some types are defined by the configuration "-1", others are defined by the received message MID=002.<br>
+
+The value SystemType[null,000,001,002,003,004] is set in the received message with the MID=002 and "-" Name<br>
+---,System type is null,enable,firmwarecheckToolNullSet.txt<br>
+000-SystemTypeNotSet,System type not set,enable,firmwarecheckTool000Set.txt<br>
+001-PowerFocus4000,Power Focus 4000,enable,firmwarecheckToolPF4000.txt<br>
+002-PowerMacs4000,Power MACS 4000,enable,firmwarecheckToolPM4000.txt<br>
+003-PowerFocus6000,Power Focus 6000,enable,firmwarecheckToolPF6000.txt<br>
+004-,Micro Torque Focus 6000,enable,firmwarecheckToolMTF6000.txt<br>
+
+This types of tool, is set from the configuration<br> 
+-1,Flex Controller,enable,firmwarecheckToolFlex.txt<br>
+-1,Focus61 Controller,enable,firmwarecheckToolFocus61.txt<br>
+-1,IXB controller,enable,firmwarecheckToolIXB.txt<br>
+-1,PF8 Controller,enable,firmwarecheckToolP8.txt<br>
+-1,StWrench Controller,enable,firmwarecheckToolStWrench.txt<br>
+-1,PF6000 Controller,enable,firmwarecheckToolPF6000.txt<br>
+-1,PM Controller,enable,firmwarecheckToolPM4000.txt<br>
+-1,MTF600 Controller,enable,firmwarecheckToolMTF6000.txt<br>
+
+
+The different firmware versions are maintained in the **"firmwarecheckToolxxx.txt"** file.
+The problem is that the version number does not have a uniform format and is set differently depending on the type.
+
+Wildcards can also be used for the firmware comparison.<br>
+"*" no character or any number of characters<br> 
+"?" exactly one character<br>
+
+Therefore, the comparison can only be carried out on a partial string.
+There are three ways to set a version number "valid,invalid,limited"
+Each line that started with quotes is a version number, each column are separated by a comma.
+The column number start with 1.<br>
+1 : the version number (or an substring).<br>
+2 : from the enumeration "valid,invalid,limited", the default value is "valid"<br>
+3 : from the enumeration "check, uncheck", the default value is "check"<br>
+4 : description is always in quotes<br>
+5 : use check partial string, the default is true from the enumeration "true,false"<br>
+6 : use a regular expression for split the input string, sample "^(3[.][0-9]{1,2})[a-z]{0,1}" <br>
+
+The default value for each column, can be defined in the file.<br>
+The default range must first appear in the text file, all lines with versions after that use these defaults<br>
+for markdown must use for < = &lt; and > &gt;
+The line must started with the text "default<xx>=", and define the default value.<br>  
+
+default<valid>={valid,invalid,limited}<br>
+default<check>={check,uncheck}<br>
+default<description>="text"<br>
+default<description,valid>="text"<br>
+default<description,limited>="text"<br>
+default<checkPartial>={true,false}<br>
+
+samples
+
+default<valid>=true<br>
+default<check>=check<br>
+default<description,valid>="good version"<br>
+default<description,limited>="no traces"<br>
+default<checkPartial>=true<br>
+
+11.14.8<br>
+10.14.4,valid<br>
+14.14.15,valid,check<br>
+14.15.15,invalid,check,"bad version"<br>
+14.16.15,limited,check,"no traces"<br>
+14.14.16.R8,,,,false<br>
+14.16.18,limited,check,"no traces",false,(.{8,8})<br>
+4.14.15,valid,uncheck<br>
+11.16.*<br>
+11.1?.8<br>
+2?.14.*8<br>

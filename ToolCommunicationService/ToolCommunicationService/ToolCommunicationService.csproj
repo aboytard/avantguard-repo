@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Version>1.0.0</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="KeycloakSupport" Version="$(KeycloakSupportVersion)" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="$(MicrosoftAspNetCoreMvcCoreVersion)" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="$(NewtonsoftJsonVersion)" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="$(JwtBearerVersion)" />
+    <PackageReference Include="System.Data.SQLite.Core" Version="$(SystemDataSQLiteCoreVersion)" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="$(SwashbuckleVersion)" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="$(SwashbuckleAnnotationVersion)" />
+    <PackageReference Include="ConfigBackendService" Version="$(ConfigBackendServiceVersion)" />
+    <PackageReference Include="ConfigManagementServiceInterfaces" Version="$(ConfigManagementServiceInterfacesVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\amp-services\src\libs\CoreServiceInterfaces\CoreServiceInterfaces.csproj" />
+    <ProjectReference Include="..\..\..\amp-services\src\libs\OPTighteningControllerLib\OPTighteningControllerLib.csproj" />
+    <ProjectReference Include="..\..\libs\AvantguardConfigurationModel\AvantguardConfigurationModel\AvantguardConfigurationModel.csproj" />
+    <ProjectReference Include="..\..\libs\SingleEntityOperationLib\SingleEntityOperationLib.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="FirmwareList.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
+    <Exec Command="set &quot;SystemPath=%25SystemRoot%25\System32&quot;&#xD;&#xA;if not &quot;%25ProgramFiles(x86)%25&quot;==&quot;&quot; (&#xD;&#xA;    if exist %25SystemRoot%25\Sysnative\* set &quot;SystemPath=%25SystemRoot%25\Sysnative&quot;&#xD;&#xA;)&#xD;&#xA;&#xD;&#xA;%25SystemPath%25\WindowsPowerShell\v1.0\PowerShell.exe -ExecutionPolicy Bypass -NoLogo -NonInteractive -NoProfile -WindowStyle Hidden -File $(ProjectDir)\..\..\Scripts\CreateLaunchSettingsJson.ps1 $(ProjectDir) $(TargetDir)" />
+  </Target>
+
+  
+</Project>

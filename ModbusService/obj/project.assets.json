@@ -1,0 +1,260 @@
+{
+  "version": 3,
+  "targets": {
+    "net6.0": {
+      "NModbus/3.0.80": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/NModbus.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/NModbus.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "System.Threading.Tasks.Dataflow/6.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/System.Threading.Tasks.Dataflow.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/System.Threading.Tasks.Dataflow.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/netcoreapp3.1/_._": {}
+        }
+      },
+      "IOSignalSequenceLib/1.0.2-beta8": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "dependencies": {
+          "ServiceInterfaces": "1.7.0-beta5"
+        },
+        "compile": {
+          "bin/placeholder/IOSignalSequenceLib.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/IOSignalSequenceLib.dll": {}
+        }
+      },
+      "ServiceInterfaces/1.7.0-beta5": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "dependencies": {
+          "ServiceInterfacesBase": "1.1.2-beta2"
+        },
+        "compile": {
+          "bin/placeholder/ServiceInterfaces.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ServiceInterfaces.dll": {}
+        }
+      },
+      "ServiceInterfacesBase/1.1.2-beta2": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "compile": {
+          "bin/placeholder/ServiceInterfacesBase.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ServiceInterfacesBase.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "NModbus/3.0.80": {
+      "sha512": "bNwAoNEc3xC6c9jaRlh8T7l5YBHeiIa6qeiSY9GhqGLimZejfMFsAYuTH5gWIjZYk/ni8vqD+RUsxGGuRQ3tVw==",
+      "type": "package",
+      "path": "nmodbus/3.0.80",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.txt",
+        "README.md",
+        "lib/net46/NModbus.dll",
+        "lib/net46/NModbus.xml",
+        "lib/net6.0/NModbus.dll",
+        "lib/net6.0/NModbus.xml",
+        "lib/netstandard1.3/NModbus.dll",
+        "lib/netstandard1.3/NModbus.xml",
+        "lib/netstandard2.0/NModbus.dll",
+        "lib/netstandard2.0/NModbus.xml",
+        "nmodbus.3.0.80.nupkg.sha512",
+        "nmodbus.nuspec"
+      ]
+    },
+    "System.Threading.Tasks.Dataflow/6.0.0": {
+      "sha512": "+tyDCU3/B1lDdOOAJywHQoFwyXIUghIaP2BxG79uvhfTnO+D9qIgjVlL/JV2NTliYbMHpd6eKDmHp2VHpij7MA==",
+      "type": "package",
+      "path": "system.threading.tasks.dataflow/6.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/netcoreapp2.0/System.Threading.Tasks.Dataflow.targets",
+        "buildTransitive/netcoreapp3.1/_._",
+        "lib/net461/System.Threading.Tasks.Dataflow.dll",
+        "lib/net461/System.Threading.Tasks.Dataflow.xml",
+        "lib/net6.0/System.Threading.Tasks.Dataflow.dll",
+        "lib/net6.0/System.Threading.Tasks.Dataflow.xml",
+        "lib/netstandard2.0/System.Threading.Tasks.Dataflow.dll",
+        "lib/netstandard2.0/System.Threading.Tasks.Dataflow.xml",
+        "lib/netstandard2.1/System.Threading.Tasks.Dataflow.dll",
+        "lib/netstandard2.1/System.Threading.Tasks.Dataflow.xml",
+        "system.threading.tasks.dataflow.6.0.0.nupkg.sha512",
+        "system.threading.tasks.dataflow.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "IOSignalSequenceLib/1.0.2-beta8": {
+      "type": "project",
+      "path": "../../libs/IOSignalSequenceLib/IOSignalSequenceLib.csproj",
+      "msbuildProject": "../../libs/IOSignalSequenceLib/IOSignalSequenceLib.csproj"
+    },
+    "ServiceInterfaces/1.7.0-beta5": {
+      "type": "project",
+      "path": "../../libs/ServiceInterfaces/ServiceInterfaces.csproj",
+      "msbuildProject": "../../libs/ServiceInterfaces/ServiceInterfaces.csproj"
+    },
+    "ServiceInterfacesBase/1.1.2-beta2": {
+      "type": "project",
+      "path": "../../libs/ServiceInterfacesBase/ServiceInterfacesBase.csproj",
+      "msbuildProject": "../../libs/ServiceInterfacesBase/ServiceInterfacesBase.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net6.0": [
+      "AMPCore >= 1.4.3-beta2",
+      "IOSignalSequenceLib >= 1.0.2-beta8",
+      "NModbus >= 3.0.80",
+      "System.Threading.Tasks.Dataflow >= 6.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\alban\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.5-beta8",
+    "restore": {
+      "projectUniqueName": "D:\\Code\\Code\\Avantguard\\amp-services\\src\\ModbusService\\ModbusService\\ModbusService.csproj",
+      "projectName": "ModbusService",
+      "projectPath": "D:\\Code\\Code\\Avantguard\\amp-services\\src\\ModbusService\\ModbusService\\ModbusService.csproj",
+      "packagesPath": "C:\\Users\\alban\\.nuget\\packages\\",
+      "outputPath": "D:\\Code\\Code\\Avantguard\\amp-services\\src\\ModbusService\\ModbusService\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\alban\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net6.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "projectReferences": {
+            "D:\\Code\\Code\\Avantguard\\amp-services\\src\\libs\\IOSignalSequenceLib\\IOSignalSequenceLib.csproj": {
+              "projectPath": "D:\\Code\\Code\\Avantguard\\amp-services\\src\\libs\\IOSignalSequenceLib\\IOSignalSequenceLib.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "noWarn": [
+          "NU1504",
+          "NU1803"
+        ],
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net6.0": {
+        "targetAlias": "net6.0",
+        "dependencies": {
+          "AMPCore": {
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[1.4.3-beta2, )"
+          },
+          "NModbus": {
+            "target": "Package",
+            "version": "[3.0.80, )"
+          },
+          "System.Threading.Tasks.Dataflow": {
+            "target": "Package",
+            "version": "[6.0.0, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[6.0.27, 6.0.27]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[6.0.27, 6.0.27]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[6.0.27, 6.0.27]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.200\\RuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Package AMPCore introuvable. Aucun package associé à cet ID n'existe dans la ou les sources suivantes : C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages, nuget.org",
+      "libraryId": "AMPCore",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
+}

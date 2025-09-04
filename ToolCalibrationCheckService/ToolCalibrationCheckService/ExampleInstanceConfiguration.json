@@ -1,0 +1,12 @@
+{
+  "listeningUrl": "http://localhost:5901",
+  "calibrationStationTimeout": 500,
+  "mapControllerStations": [
+    {
+      "EquipmentIndex": "10.49.102.53_4545",
+      "AttachedStationIds": [
+        "1_1"
+      ]
+    }
+  ]
+}

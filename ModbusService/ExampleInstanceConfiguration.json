@@ -1,0 +1,243 @@
+{
+    "ipAddress": "10.49.100.137",
+    "port": 502,
+    "pollingInterval": "00:00:00.1",
+    "logEventOrigin": "Modbus Device 10.49.100.137:502",
+    "ioSignals": [
+        {
+            "id": "Station 1_1 Controller 1",
+            "ioSignalDescriptors": [
+                {
+                    "name": "line",
+                    "value": "1"
+                },
+                {
+                    "name": "station",
+                    "value": "1"
+                },
+                {
+                    "name": "controller",
+                    "value": "1"
+                }
+            ],
+            "inputSignals": [
+                {
+                    "modbusAddress": 0,
+                    "signalAddress": {
+                        "address": "1"
+                    },
+                    "debounceTime": "00:00:00.5"
+                },
+                {
+                    "modbusAddress": 1,
+                    "signalAddress": {
+                        "address": "2"
+                    }
+                },
+                {
+                    "modbusAddress": 2,
+                    "signalAddress": {
+                        "address": "3"
+                    }
+                },
+                {
+                    "modbusAddress": 3,
+                    "signalAddress": {
+                        "address": "4"
+                    }
+                },
+                {
+                    "modbusAddress": 4,
+                    "signalAddress": {
+                        "address": "5"
+                    }
+                },
+                {
+                    "modbusAddress": 5,
+                    "signalAddress": {
+                        "address": "6"
+                    }
+                },
+                {
+                    "modbusAddress": 6,
+                    "signalAddress": {
+                        "address": "7"
+                    }
+                },
+                {
+                    "modbusAddress": 7,
+                    "signalAddress": {
+                        "address": "8"
+                    }
+                }
+            ],
+            "outputSignals": [
+                {
+                    "modbusAddress": 0,
+                    "signalAddress": {
+                        "address": "1"
+                    }
+                },
+                {
+                    "modbusAddress": 1,
+                    "signalAddress": {
+                        "address": "2"
+                    }
+                },
+                {
+                    "modbusAddress": 2,
+                    "signalAddress": {
+                        "address": "3"
+                    }
+                },
+                {
+                    "modbusAddress": 3,
+                    "signalAddress": {
+                        "address": "4"
+                    }
+                },
+                {
+                    "modbusAddress": 4,
+                    "signalAddress": {
+                        "address": "5"
+                    }
+                },
+                {
+                    "modbusAddress": 5,
+                    "signalAddress": {
+                        "address": "6"
+                    }
+                },
+                {
+                    "modbusAddress": 6,
+                    "signalAddress": {
+                        "address": "7"
+                    }
+                },
+                {
+                    "modbusAddress": 7,
+                    "signalAddress": {
+                        "address": "8"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "Station 1_1 Controller 2",
+            "ioSignalDescriptors": [
+                {
+                    "name": "line",
+                    "value": "1"
+                },
+                {
+                    "name": "station",
+                    "value": "1"
+                },
+                {
+                    "name": "controller",
+                    "value": "2"
+                }
+            ],
+            "inputSignals": [
+                {
+                    "modbusAddress": 8,
+                    "signalAddress": {
+                        "address": "1"
+                    }
+                },
+                {
+                    "modbusAddress": 9,
+                    "signalAddress": {
+                        "address": "2"
+                    }
+                },
+                {
+                    "modbusAddress": 10,
+                    "signalAddress": {
+                        "address": "3"
+                    }
+                },
+                {
+                    "modbusAddress": 11,
+                    "signalAddress": {
+                        "address": "4"
+                    }
+                },
+                {
+                    "modbusAddress": 12,
+                    "signalAddress": {
+                        "address": "5"
+                    }
+                },
+                {
+                    "modbusAddress": 13,
+                    "signalAddress": {
+                        "address": "6"
+                    }
+                },
+                {
+                    "modbusAddress": 14,
+                    "signalAddress": {
+                        "address": "7"
+                    }
+                },
+                {
+                    "modbusAddress": 15,
+                    "signalAddress": {
+                        "address": "8"
+                    }
+                }
+            ],
+            "outputSignals": [
+                {
+                    "modbusAddress": 8,
+                    "signalAddress": {
+                        "address": "1"
+                    }
+                },
+                {
+                    "modbusAddress": 9,
+                    "signalAddress": {
+                        "address": "2"
+                    }
+                },
+                {
+                    "modbusAddress": 10,
+                    "signalAddress": {
+                        "address": "3"
+                    }
+                },
+                {
+                    "modbusAddress": 11,
+                    "signalAddress": {
+                        "address": "4"
+                    }
+                },
+                {
+                    "modbusAddress": 12,
+                    "signalAddress": {
+                        "address": "5"
+                    }
+                },
+                {
+                    "modbusAddress": 13,
+                    "signalAddress": {
+                        "address": "6"
+                    }
+                },
+                {
+                    "modbusAddress": 14,
+                    "signalAddress": {
+                        "address": "7"
+                    }
+                },
+                {
+                    "modbusAddress": 15,
+                    "signalAddress": {
+                        "address": "8"
+                    }
+                }
+            ]
+        }
+    ]
+}

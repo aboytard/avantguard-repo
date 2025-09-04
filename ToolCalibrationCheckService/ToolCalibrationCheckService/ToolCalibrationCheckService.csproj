@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNetServiceLib" Version="$(AspNetServiceLibVersion)" />
+    <PackageReference Include="KeycloakSupport" Version="$(KeycloakSupportVersion)" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="$(MicrosoftAspNetCoreMvcCoreVersion)" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="$(SwashbuckleVersion)" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="$(SwashbuckleAnnotationVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\amp-services\src\CommunicationService\CommunicationService\CommunicationService.csproj" />
+    <ProjectReference Include="..\..\libs\AvantguardServiceInterfaces\AvantguardServiceInterfaces\AvantguardServiceInterfaces.csproj" />
+  </ItemGroup>
+
+
+
+</Project>

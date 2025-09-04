@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "ToolCalibrationCheckService": {
+      "commandName": "Executable",
+      "executablePath": "dotnet.exe",
+      "commandLineArgs": "$(AMPServiceProcess) standalone -c  \"%PROJECT_DIR%ExampleInstanceConfiguration.json\" -u amqp://%AMP_LOGIN%:%AMP_PASSWORD%@%AMP_HOST%:%AMP_PORT%/%AMP_VHOST% ToolCalibrationCheckService $(TargetPath)"
+    }
+  }
+}

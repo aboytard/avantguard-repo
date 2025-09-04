@@ -1,0 +1,12 @@
+{
+    "profiles": {
+        "HelpFeatureService": {
+            "commandName": "Executable",
+            "executablePath": "dotnet.exe",
+            "commandLineArgs": "$(AMPServiceProcess) standalone -c \"C:/Users/a00542157/Code/Avantguard/avantguard-services/HelpFeatureService/HelpFeatureService/ExampleInstanceConfiguration.json\" -u amqp://amp:Alban1@localhost:5672/amp HelpFeatureService $(TargetPath)",
+            "environmentVariables": {
+                "KEYCLOAK_URI": "http://localhost:6396"
+            }
+        }
+    }
+}

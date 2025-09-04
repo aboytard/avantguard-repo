@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Version>1.0.0</Version>
+    <OutputType>Library</OutputType>
+    <Authors>Atlas Copco AB</Authors>
+    <Company>Atlas Copco Industrial Technique AB</Company>
+    <Description>This component is part of AMS.</Description>
+    <Copyright>Atlas Copco Industrial Technique AB © 2008-2022</Copyright>
+	  <ObfuscationKeepApiOnPublish>true</ObfuscationKeepApiOnPublish>
+  </PropertyGroup>
+
+
+
+  <ItemGroup>
+    <None Remove="CustomizedDefaultArticle.json" />
+  </ItemGroup>
+
+
+
+  <ItemGroup>
+    <PackageReference Include="AspNetServiceLib" Version="$(AspNetServiceLibVersion)" />
+    <PackageReference Include="ConfigManagementServiceInterfaces" Version="$(ConfigManagementServiceInterfacesVersion)" />
+    <PackageReference Include="HtmlAgilityPack" Version="$(HtmlAgilityPackVersion)" />
+    <PackageReference Include="System.Data.SQLite.Core" Version="$(SystemDataSQLiteCoreVersion)" />
+    <PackageReference Include="System.IO.FileSystem" Version="$(SystemIOFileSystemVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\libs\AvantguardServiceInterfaces\AvantguardServiceInterfaces\AvantguardServiceInterfaces.csproj" />
+  </ItemGroup>
+
+    <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
+        <Exec Command="set &quot;SystemPath=%25SystemRoot%25\System32&quot;&#xD;&#xA;if not &quot;%25ProgramFiles(x86)%25&quot;==&quot;&quot; (&#xD;&#xA;    if exist %25SystemRoot%25\Sysnative\* set &quot;SystemPath=%25SystemRoot%25\Sysnative&quot;&#xD;&#xA;)&#xD;&#xA;&#xD;&#xA;%25SystemPath%25\WindowsPowerShell\v1.0\PowerShell.exe -ExecutionPolicy Bypass -NoLogo -NonInteractive -NoProfile -WindowStyle Hidden -File $(ProjectDir)\..\..\Scripts\CreateLaunchSettingsJson.ps1 $(ProjectDir) $(TargetDir)" />
+    </Target>
+
+</Project>

@@ -1,0 +1,25 @@
+{
+  "listeningUrl": "http://localhost:5700",
+  "firmwareListFilename": "FirmwareList.json",
+  "tighteningControls": [
+    {
+      "screwdriverId": "127.0.0.1_4545",
+      "descriptors": [
+        {
+          "name": "controller",
+          "value": "127.0.0.1_4545"
+        }
+      ],
+      "connectionDetails": {
+        "hostname": "127.0.0.1",
+        "port": 4545,
+        "type": 1,
+        "subType": "PF4000"
+      },
+      "displayName": "Tool 1"
+    }
+  ],
+  "requestTimeout": 2000,
+  "readTimeout": 5000,
+  "highestCommunicationStartRevision":  6
+}

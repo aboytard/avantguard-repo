@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "ToolCommunicationService": {
+      "commandName": "Executable",
+      "executablePath": "dotnet.exe",
+      "commandLineArgs": "$(AMPServiceProcess) standalone -c \"C:/Users/a00542157/Code/Avantguard/avantguard-services/ToolCommunicationService/ToolCommunicationService/ExampleInstanceConfiguration.json\" -u amqp://amp:Alban1@localhost:5672/amp ToolCommunicationService $(TargetPath)",
+      "environmentVariables": {
+        "KEYCLOAK_URI": "http://localhost:6396"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "listeningUrl": "ws://0.0.0.0:12345",
+  "receiverKeys": [
+    "operator-guidance"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "ModbusService": {
+      "commandName": "Executable",
+      "executablePath": "dotnet.exe",
+      "commandLineArgs": "$(AMPServiceProcess) standalone -c \"$(ProjectDir)\\ExampleInstanceConfiguration.json\" TestModbusService $(TargetPath)"
+    }
+  }
+}

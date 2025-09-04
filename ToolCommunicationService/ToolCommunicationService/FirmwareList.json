@@ -1,0 +1,91 @@
+[
+  {
+    "systemType": "DefaultItem",
+    "systemTypeName": null,
+    "enabled": false,
+    "systemTypeValue": -1,
+    "toolTypeName": "System type is null",
+    "controllerVersionItems": []
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "SystemTypeNotSet",
+    "enabled": true,
+    "systemTypeValue": 0,
+    "toolTypeName": "System type not set",
+    "controllerVersionItems": [
+      {
+        "version": "3.29a",
+        "validType": "valid",
+        "enabled": true,
+        "checkPartialString": true
+      }
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "PowerFocus4000",
+    "enabled": true,
+    "systemTypeValue": 1,
+    "toolTypeName": "Power Focus 4000",
+    "controllerVersionItems": [
+      {
+        "version": "14.14.31",
+        "validType": "valid",
+        "enabled": true,
+        "checkPartialString": true
+      }
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "PowerMacs4000",
+    "enabled": true,
+    "systemTypeValue": 2,
+    "toolTypeName": "Power MACS 4000",
+    "controllerVersionItems": [
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "PowerFocus6000",
+    "enabled": true,
+    "systemTypeValue": 3,
+    "toolTypeName": "Power Focus 6000",
+    "controllerVersionItems": [
+      {
+        "version": "3.6.11.10781",
+        "validType": "valid",
+        "enabled": true,
+        "checkPartialString": true
+      },
+      {
+        "version": "3.10.0.19814",
+        "validType": "valid",
+        "enabled": true,
+        "checkPartialString": true
+      },
+      {
+        "version": "3.9.1.18343",
+        "validType": "invalid",
+        "enabled": true,
+        "checkPartialString": true
+      }
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "MTF6000",
+    "enabled": true,
+    "systemTypeValue": 4,
+    "toolTypeName": "Micro Torque Focus 6000",
+    "controllerVersionItems": [
+      {
+        "version": "2.0.4.1",
+        "validType": "valid",
+        "enabled": true,
+        "checkPartialString": true
+      }
+    ]
+  }
+]

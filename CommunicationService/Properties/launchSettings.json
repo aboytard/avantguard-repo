@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "CommunicationService": {
+      "commandName": "Executable",
+      "executablePath": "dotnet.exe",
+      "commandLineArgs": "$(AMPServiceProcess) standalone -c \"$(ProjectDir)\\ExampleInstanceConfiguration.json\" -u amqp://amp:5_Il3_a0_4hdbi_N@localhost:5672/amp CommunicationService $(TargetPath)"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+[
+  {
+    "systemType": "DefaultItem",
+    "systemTypeName": null,
+    "enabled": true,
+    "systemTypeValue": -1,
+    "toolTypeName": "System type is null",
+    "controllerVersionItems": [
+      {
+        "version": "11.14.8",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      },
+      {
+        "version": "10.14.4",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      },
+      {
+        "version": "14.14.15",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      },
+      {
+        "version": "14.14.16.R8",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": false
+      },
+      {
+        "version": "14.14.18",
+        "validType": "valid",
+        "enabled": true,
+        "description": "no traces",
+        "checkPartialString": false,
+        "regExValue": ".{8,8}"
+      }
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "SystemTypeNotSet",
+    "enabled": true,
+    "systemTypeValue": 0,
+    "toolTypeName": "System type not set",
+    "controllerVersionItems": [
+      {
+        "version": "21.14.8",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      },
+      {
+        "version": "20.14.4",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      }
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "PowerFocus4000",
+    "enabled": true,
+    "systemTypeValue": 1,
+    "toolTypeName": "Power Focus 4000",
+    "controllerVersionItems": [
+      {
+        "version": "31.14.8",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      },
+      {
+        "version": "30.14.4",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      }
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "PowerMacs4000",
+    "enabled": true,
+    "systemTypeValue": 2,
+    "toolTypeName": "Power MACS 4000",
+    "controllerVersionItems": [
+      {
+        "version": "41.14.8",
+        "validType": "invalid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      },
+      {
+        "version": "40.14.4",
+        "validType": "limited",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      }
+    ]
+  },
+  {
+    "systemType": "MID002",
+    "systemTypeName": "PowerFocus6000",
+    "enabled": true,
+    "systemTypeValue": 3,
+    "toolTypeName": "Power Focus 6000",
+    "controllerVersionItems": [
+      {
+        "version": "41.14.8",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": true
+      },
+      {
+        "version": "1",
+        "validType": "valid",
+        "enabled": true,
+        "description": "good version",
+        "checkPartialString": false
+      }
+    ]
+  }
+]

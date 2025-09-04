@@ -1,0 +1,11 @@
+﻿.vs
+Architecture/AspNetServiceLib/obj
+CommunicationService/obj
+CommunicationServiceTests/obj
+HelpFeatureService/obj
+HelpFeatureServiceTests/obj
+ModbusServiceTests/obj
+ToolCalibrationCheckService/ToolCalibrationCheckService/obj
+ToolCalibrationCheckService/ToolCalibrationCheckServiceTests/obj
+ToolCommunicationService/ToolCommunicationService/obj
+ToolCommunicationService/ToolCommunicationServiceTests/obj
